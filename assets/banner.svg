@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-label="Agent Deployment Orchestrator: one goal in, a whole team delivers">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1416"/><stop offset="0.6" stop-color="#0F2224"/><stop offset="1" stop-color="#0F3533"/></linearGradient>
+    <radialGradient id="gl1" cx="0.9" cy="0.1" r="0.55"><stop offset="0" stop-color="#14B8A6" stop-opacity="0.45"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gl2" cx="0.02" cy="1" r="0.5"><stop offset="0" stop-color="#FB923C" stop-opacity="0.28"/><stop offset="1" stop-color="#FB923C" stop-opacity="0"/></radialGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDBA74"/><stop offset="1" stop-color="#F97316"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/></pattern>
+  </defs>
+  <rect width="1280" height="440" rx="28" fill="url(#bg)"/><rect width="1280" height="440" rx="28" fill="url(#grid)"/>
+  <rect width="1280" height="440" rx="28" fill="url(#gl1)"/><rect width="1280" height="440" rx="28" fill="url(#gl2)"/>
+  <g transform="translate(72 70)">
+    <rect width="104" height="104" rx="24" fill="url(#tile)"/>
+    <g stroke="#0E1416" stroke-width="6" stroke-linecap="round" fill="none">
+      <path d="M52 52 L36 36 M52 52 L68 36 M52 52 L36 68 M52 52 L68 68"/>
+    </g>
+    <g fill="#0E1416"><circle cx="28" cy="28" r="10"/><circle cx="76" cy="28" r="10"/><circle cx="28" cy="76" r="10"/><circle cx="76" cy="76" r="10"/></g><g fill="#FDBA74"><circle cx="28" cy="28" r="3"/><circle cx="76" cy="28" r="3"/><circle cx="28" cy="76" r="3"/><circle cx="76" cy="76" r="3"/></g><circle cx="52" cy="52" r="13" fill="#0E1416"/><circle cx="52" cy="52" r="4.5" fill="#FDBA74"/>
+  </g>
+  <text x="200" y="112" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="#FFFFFF" letter-spacing="-1">Agent Deployment</text>
+  <text x="200" y="166" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="#FB923C" letter-spacing="-1">Orchestrator</text>
+  <text x="74" y="236" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">One goal in. A whole team delivers.</text>
+  <text x="74" y="270" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" fill="#A7C4C2">Assembles real agents, gets your approval, and lets you watch the work —</text>
+  <text x="74" y="294" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" fill="#A7C4C2">as a 3D operations centre or live, with a cursor for every agent.</text>
+  <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#0E1416">
+    <g transform="translate(74 336)"><rect width="104" height="34" rx="17" fill="#14B8A6"/><text x="52" y="22">Introduce</text></g>
+    <g transform="translate(186 336)"><rect width="78" height="34" rx="17" fill="#38BDF8"/><text x="39" y="22">Brief</text></g>
+    <g transform="translate(272 336)"><rect width="98" height="34" rx="17" fill="#A78BFA"/><text x="49" y="22">Approve</text></g>
+    <g transform="translate(378 336)"><rect width="82" height="34" rx="17" fill="#FB923C"/><text x="41" y="22">Watch</text></g>
+    <g transform="translate(468 336)"><rect width="96" height="34" rx="17" fill="#F472B6"/><text x="48" y="22">Execute</text></g>
+    <g transform="translate(572 336)"><rect width="82" height="34" rx="17" fill="#FACC15"/><text x="41" y="22">Verify</text></g>
+    <g transform="translate(662 336)"><rect width="90" height="34" rx="17" fill="#34D399"/><text x="45" y="22">Deliver</text></g>
+  </g>
+  <g transform="translate(860 64)">
+    <rect width="356" height="312" rx="18" fill="#132326" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="22" cy="22" r="5" fill="#F87171"/><circle cx="38" cy="22" r="5" fill="#FACC15"/><circle cx="54" cy="22" r="5" fill="#34D399"/>
+    <text x="336" y="27" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#A7C4C2" text-anchor="end">LIVE VIEW</text>
+    <rect x="20" y="44" width="316" height="80" rx="10" fill="#1B3236"/>
+    <rect x="36" y="62" width="170" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.85"/>
+    <rect x="36" y="86" width="120" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.35"/>
+    <rect x="232" y="62" width="88" height="44" rx="8" fill="#FB923C" fill-opacity="0.85"/>
+    <rect x="20" y="136" width="150" height="72" rx="10" fill="#1B3236"/>
+    <rect x="186" y="136" width="150" height="72" rx="10" fill="#1B3236"/>
+    <rect x="34" y="152" width="100" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.5"/><rect x="34" y="170" width="70" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.25"/>
+    <rect x="200" y="152" width="100" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.5"/><rect x="200" y="170" width="70" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.25"/>
+    <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">
+      <path d="M196 70 l0 22 l6 -5 l4 9 l4 -2 l-4 -9 l8 0 z" fill="#14B8A6" stroke="#0E1416" stroke-width="1.5"/>
+      <rect x="212" y="94" width="72" height="20" rx="6" fill="#14B8A6"/><text x="248" y="108" text-anchor="middle" fill="#0E1416">D1 · Design</text>
+      <path d="M120 156 l0 22 l6 -5 l4 9 l4 -2 l-4 -9 l8 0 z" fill="#38BDF8" stroke="#0E1416" stroke-width="1.5"/>
+      <rect x="64" y="182" width="88" height="20" rx="6" fill="#38BDF8"/><text x="108" y="196" text-anchor="middle" fill="#0E1416">R1 · Research</text>
+      <path d="M286 172 l0 22 l6 -5 l4 9 l4 -2 l-4 -9 l8 0 z" fill="#FACC15" stroke="#0E1416" stroke-width="1.5"/>
+      <rect x="244" y="198" width="60" height="20" rx="6" fill="#FACC15"/><text x="274" y="212" text-anchor="middle" fill="#0E1416">Q1 · QA</text>
+    </g>
+    <line x1="20" y1="232" x2="336" y2="232" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="20" y="258" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#A7C4C2">Tasks</text>
+    <text x="336" y="258" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="end">11 / 14 done</text>
+    <rect x="20" y="272" width="316" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.1"/>
+    <rect x="20" y="272" width="248" height="10" rx="5" fill="#34D399"/>
+  </g>
+</svg>

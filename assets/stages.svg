@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 580" width="1280" height="580" role="img" aria-label="The seven stages of an operation: introduce, assess, brief, watch, execute, verify, deliver">
+  <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/></pattern>
+  <radialGradient id="gl" cx="0.5" cy="0" r="0.6"><stop offset="0" stop-color="#14B8A6" stop-opacity="0.25"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1280" height="580" rx="28" fill="#0E1416"/><rect width="1280" height="580" rx="28" fill="url(#grid)"/><rect width="1280" height="580" rx="28" fill="url(#gl)"/>
+  <text x="640" y="66" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF" text-anchor="middle">How an operation runs</text>
+  <text x="640" y="96" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#A7C4C2" text-anchor="middle">Seven stages, in order. Nothing is built before you approve the plan.</text>
+  <g transform="translate(44 128)">
+    <rect width="280" height="196" rx="18" fill="#132326" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect width="280" height="6" rx="3" fill="#14B8A6"/>
+    <circle cx="44" cy="52" r="22" fill="#14B8A6"/><text x="44" y="60" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#0E1416" text-anchor="middle">1</text>
+    <text x="24" y="112" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">Introduce</text>
+    <text x="24" y="144" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A7C4C2">Says who it is, then asks</text>
+    <text x="24" y="166" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A7C4C2">what you want to accomplish.</text>
+  </g>
+  <g transform="translate(348 128)">
+    <rect width="280" height="196" rx="18" fill="#132326" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect width="280" height="6" rx="3" fill="#38BDF8"/>
+    <circle cx="44" cy="52" r="22" fill="#38BDF8"/><text x="44" y="60" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#0E1416" text-anchor="middle">2</text>
+    <text x="24" y="112" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">Assess</text>
+    <text x="24" y="144" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A7C4C2">Checks the real agents, tools,</text>
+    <text x="24" y="166" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A7C4C2">skills and connections.</text>
+  </g>
+  <g transform="translate(652 128)">
+    <rect width="280" height="196" rx="18" fill="#132326" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect width="280" height="6" rx="3" fill="#A78BFA"/>
+    <circle cx="44" cy="52" r="22" fill="#A78BFA"/><text x="44" y="60" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#0E1416" text-anchor="middle">3</text>
+    <text x="24" y="112" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">Brief</text>
+    <text x="24" y="144" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A7C4C2">Team, plan, resources, risks,</text>
+    <text x="24" y="166" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A7C4C2">then waits for your yes.</text>
+  </g>
+  <g transform="translate(956 128)">
+    <rect width="280" height="196" rx="18" fill="#132326" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect width="280" height="6" rx="3" fill="#FB923C"/>
+    <circle cx="44" cy="52" r="22" fill="#FB923C"/><text x="44" y="60" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#0E1416" text-anchor="middle">4</text>
+    <text x="24" y="112" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">Watch</text>
+    <text x="24" y="144" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A7C4C2">You choose 3D Simulation</text>
+    <text x="24" y="166" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A7C4C2">or Live Execution.</text>
+  </g>
+  <g transform="translate(196 352)">
+    <rect width="280" height="196" rx="18" fill="#132326" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect width="280" height="6" rx="3" fill="#F472B6"/>
+    <circle cx="44" cy="52" r="22" fill="#F472B6"/><text x="44" y="60" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#0E1416" text-anchor="middle">5</text>
+    <text x="24" y="112" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">Execute</text>
+    <text x="24" y="144" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A7C4C2">Agents work in parallel and</text>
+    <text x="24" y="166" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A7C4C2">pause before big actions.</text>
+  </g>
+  <g transform="translate(500 352)">
+    <rect width="280" height="196" rx="18" fill="#132326" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect width="280" height="6" rx="3" fill="#FACC15"/>
+    <circle cx="44" cy="52" r="22" fill="#FACC15"/><text x="44" y="60" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#0E1416" text-anchor="middle">6</text>
+    <text x="24" y="112" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">Verify</text>
+    <text x="24" y="144" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A7C4C2">An independent QA pass</text>
+    <text x="24" y="166" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A7C4C2">checks every deliverable.</text>
+  </g>
+  <g transform="translate(804 352)">
+    <rect width="280" height="196" rx="18" fill="#132326" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect width="280" height="6" rx="3" fill="#34D399"/>
+    <circle cx="44" cy="52" r="22" fill="#34D399"/><text x="44" y="60" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#0E1416" text-anchor="middle">7</text>
+    <text x="24" y="112" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">Deliver</text>
+    <text x="24" y="144" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A7C4C2">Honest handover: done,</text>
+    <text x="24" y="166" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#A7C4C2">prepared and still open.</text>
+  </g>
+</svg>
